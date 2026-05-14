@@ -9,9 +9,18 @@ import UIKit
 
 class ViewController: UIViewController {
 
+    
     override func viewDidLoad() {
         super.viewDidLoad()
-        // Do any additional setup after loading the view.
+        
+        let primaryButton = CoolButton()
+        primaryButton.translatesAutoresizingMaskIntoConstraints = false
+        view.addSubview(primaryButton)
+        
+        NSLayoutConstraint.activate([
+            primaryButton.centerXAnchor.constraint(equalTo: view.centerXAnchor),
+            primaryButton.centerYAnchor.constraint(equalTo: view.centerYAnchor),
+        ])
     }
 
 
